@@ -1597,77 +1597,144 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 
 
 
-    <!-- TCAD WORK SECTION -->
+<!-- TCAD WORK SECTION -->
 
 <section id="tcad" class="projects tcad">
 
     <div class="container">
 
         <div class="section-title">
-            <h2>TCAD & Device Research</h2>
-            <span>Semiconductor Device Physics & Reliability Study</span>
+            <h2>TCAD Work</h2>
+            <span>Synopsys Sentaurus • 14-nm FinFET Fin Dislocation Analysis</span>
         </div>
 
-        <div class="projects-grid">
+        <!-- Overview -->
 
-            <!-- Research Paper Study: Fin Dislocation -->
+        <div class="tcad-overview">
 
-            <div class="project-card">
+            <h3>TCAD Analysis of Fin Dislocation Leakage in a 14-nm FinFET</h3>
 
-                <img src="fin-dislocation-study.png"
-                     alt="Fin dislocation study in 14-nm FinFET"
-                     class="img-contain">
+            <p>
+                Simulated a healthy FinFET and a defective FinFET containing a
+                fin-dislocation leakage path in Synopsys Sentaurus (SDE and SDevice),
+                and compared their OFF-state behaviour. The work follows the failure
+                mechanism reported by B. Ye et al. (IEEE Trans. Electron Devices,
+                vol. 68, no. 5, 2021), where stress-induced fin dislocation creates a
+                source-drain leakage path.
+            </p>
 
-                <div class="project-content">
+            <div class="tcad-findings">
 
-                    <h3>
-                        Study: Stress-Induced Fin Dislocation Defects in 14-nm FinFET
-                    </h3>
+                <div class="tcad-finding">
+                    <h4>0.44 eV</h4>
+                    <p>Source-channel barrier in the healthy device</p>
+                </div>
 
-                    <p>
-                        Literature study of the IEEE Transactions on Electron Devices
-                        paper "Suppression of Stress-Induced Defects in FinFET by
-                        Implantation and STI Co-Optimization" (B. Ye et al., Fudan
-                        University, 2021). Analysed how asymmetric FCVD STI oxide stress,
-                        poly-cut stress and ion-implantation damage in tall, narrow fins
-                        create fin dislocations, forming a source-drain leakage path and
-                        raising OFF-state current by about five orders of magnitude.
-                    </p>
+                <div class="tcad-finding">
+                    <h4>Barrier collapse</h4>
+                    <p>Conduction-band peak falls to about &minus;0.07 eV in the defective device</p>
+                </div>
 
-                    <p>
-                        Key takeaways: leakage-based detection using a ~100-million
-                        transistor array with 3-sigma outlier screening; low beam current
-                        and high-temperature implantation lowered the fail rate by about
-                        one order of magnitude; 11 nm fins showed roughly 1/20 the fail
-                        rate of 7 nm fins; UV curing of FCVD oxide cut the fail rate to
-                        about 1/10 of O<sub>3</sub> curing.
-                    </p>
+                <div class="tcad-finding">
+                    <h4>4.2&times;10<sup>&minus;11</sup> A</h4>
+                    <p>Healthy I<sub>off</sub> (negligible)</p>
+                </div>
 
-                    <p>
-                        <em>Source: B. Ye et al., IEEE Trans. Electron Devices,
-                        vol. 68, no. 5, pp. 2587–2589, May 2021.</em>
-                    </p>
-
-                    <div class="project-tags">
-                        <span>Literature Study</span>
-                        <span>FinFET Reliability</span>
-                        <span>Fin Dislocation</span>
-                        <span>STI FCVD Stress</span>
-                        <span>Ion Implantation</span>
-                        <span>14nm Process</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="https://doi.org/10.1109/TED.2021.3068241" target="_blank">
-                            <i class="fas fa-external-link-alt"></i> View Paper (IEEE)
-                        </a>
-                    </div>
-
+                <div class="tcad-finding">
+                    <h4>Resistor-like I<sub>D</sub>&ndash;V<sub>D</sub></h4>
+                    <p>About 25 k&Omega; at low bias, about 87 k&Omega; at higher bias</p>
                 </div>
 
             </div>
 
+            <div class="project-tags">
+                <span>Synopsys Sentaurus</span>
+                <span>SDE</span>
+                <span>SDevice</span>
+                <span>FinFET</span>
+                <span>Fin Dislocation</span>
+                <span>Band Diagram</span>
+                <span>Leakage Analysis</span>
+                <span>14nm</span>
+            </div>
+
+            <div class="project-links">
+                <a href="https://doi.org/10.1109/TED.2021.3068241" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> Reference Paper (IEEE)
+                </a>
+            </div>
+
         </div>
+
+        <!-- Figures -->
+
+        <div class="tcad-gallery">
+
+            <figure class="tcad-figure">
+                <img src="images/tcad-electron-density.png"
+                     alt="Electron density in healthy and defective FinFET">
+                <figcaption>
+                    <h4>Electron Density</h4>
+                    <p>
+                        In the healthy fin the channel is separated from source and drain.
+                        In the defective fin a high-density region extends along the fin
+                        bottom, linking source and drain.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure class="tcad-figure">
+                <img src="images/tcad-current-density.png"
+                     alt="Current density in healthy and defective FinFET">
+                <figcaption>
+                    <h4>Current Density (OFF State)</h4>
+                    <p>
+                        The healthy device carries almost no current, while the defective
+                        device shows strong current crowding at the fin bottom.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure class="tcad-figure">
+                <img src="images/tcad-band-diagram.png"
+                     alt="Conduction band diagram of healthy and defective FinFET">
+                <figcaption>
+                    <h4>Conduction Band Profile</h4>
+                    <p>
+                        The healthy device has a 0.44 eV barrier. In the defective device
+                        the barrier is removed, which allows source-to-drain leakage.
+                    </p>
+                </figcaption>
+            </figure>
+
+            <figure class="tcad-figure">
+                <img src="images/tcad-idvd.png"
+                     alt="Drain current versus drain voltage for healthy and defective FinFET">
+                <figcaption>
+                    <h4>I<sub>D</sub>&ndash;V<sub>D</sub> Characteristics</h4>
+                    <p>
+                        The defective device behaves like a resistor, with a slope of
+                        about 25 k&Omega; at low bias and about 87 k&Omega; at higher bias.
+                        Healthy I<sub>off</sub> = 4.2&times;10<sup>&minus;11</sup> A.
+                    </p>
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <!-- Workflow -->
+
+        <figure class="tcad-figure tcad-workflow">
+            <img src="images/tcad-sentaurus-workflow.png"
+                 alt="Sentaurus Workbench project for FinFET simulation">
+            <figcaption>
+                <h4>Simulation Workflow</h4>
+                <p>
+                    Sentaurus Workbench project with SDE (structure generation) and
+                    SDevice (device simulation) running for the 14-nm FinFET.
+                </p>
+            </figcaption>
+        </figure>
 
     </div>
 
