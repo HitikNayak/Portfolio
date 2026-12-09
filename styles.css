@@ -2130,3 +2130,10 @@ footer hr{
     align-items:center;
     justify-content:center;
 }
+
+.project-card img.img-contain {
+    object-fit: contain;      /* show the full image, no cropping */
+    background: #ffffff;      /* fills empty space; change to #0d1117 for dark */
+    height: 300px;            /* adjust to match your other cards */
+    width: 100%;
+}
