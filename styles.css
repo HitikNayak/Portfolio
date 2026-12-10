@@ -2131,9 +2131,110 @@ footer hr{
     justify-content:center;
 }
 
-.project-card img.img-contain {
-    object-fit: contain;      /* show the full image, no cropping */
-    background: #ffffff;      /* fills empty space; change to #0d1117 for dark */
-    height: 300px;            /* adjust to match your other cards */
-    width: 100%;
+/* =========================
+   TCAD SECTION (add to end of styles.css)
+========================= */
+
+.tcad-overview{
+    background:#1f2937;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:35px;
+    margin-bottom:40px;
+}
+
+.tcad-overview h3{
+    color:var(--accent);
+    font-size:1.6rem;
+    margin-bottom:15px;
+}
+
+.tcad-overview p{
+    color:#d1d5db;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.tcad-findings{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.tcad-finding{
+    background:var(--card);
+    border-left:4px solid #00d4ff;
+    border-radius:12px;
+    padding:18px;
+}
+
+.tcad-finding h4{
+    color:var(--accent);
+    font-size:1.2rem;
+    margin-bottom:6px;
+}
+
+.tcad-finding p{
+    color:#cbd5e1;
+    font-size:.9rem;
+    line-height:1.5;
+    margin:0;
+}
+
+.tcad-gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+    gap:30px;
+    margin-bottom:30px;
+}
+
+.tcad-figure{
+    background:#1f2937;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.tcad-figure:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,212,255,.25);
+}
+
+.tcad-figure img{
+    width:100%;
+    height:auto;
+    background:#fff;
+    padding:10px;
+    display:block;
+}
+
+.tcad-figure figcaption{
+    padding:20px 25px;
+}
+
+.tcad-figure figcaption h4{
+    color:var(--accent);
+    margin-bottom:8px;
+}
+
+.tcad-figure figcaption p{
+    color:#d1d5db;
+    line-height:1.7;
+    font-size:.95rem;
+}
+
+.tcad-workflow{
+    max-width:800px;
+    margin:0 auto;
+}
+
+@media(max-width:600px){
+    .tcad-gallery{
+        grid-template-columns:1fr;
+    }
+    .tcad-overview{
+        padding:22px;
+    }
 }
