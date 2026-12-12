@@ -2238,3 +2238,165 @@ footer hr{
         padding:22px;
     }
 }
+
+
+
+
+
+
+/* =========================
+   MICROFABRICATION SECTION (add to end of styles.css)
+========================= */
+
+.microfab{
+    background:var(--bg);
+}
+
+.microfab-overview{
+    max-width:850px;
+    margin:0 auto 50px;
+    text-align:center;
+}
+
+.microfab-overview p{
+    color:#d1d5db;
+    line-height:1.9;
+    margin-bottom:20px;
+}
+
+.microfab-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-bottom:50px;
+}
+
+.microfab-card{
+    position:relative;
+    background:#1f2937;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:30px 25px;
+    transition:.4s;
+}
+
+.microfab-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,212,255,.25);
+}
+
+.microfab-num{
+    display:inline-block;
+    background:#00d4ff;
+    color:#000;
+    font-weight:700;
+    font-size:.85rem;
+    padding:5px 12px;
+    border-radius:20px;
+    margin-bottom:15px;
+}
+
+.microfab-card h3{
+    color:var(--accent);
+    font-size:1.2rem;
+    margin-bottom:12px;
+}
+
+.microfab-card p{
+    color:#d1d5db;
+    line-height:1.7;
+    font-size:.95rem;
+}
+
+.microfab-gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));
+    gap:30px;
+    margin-bottom:50px;
+}
+
+.microfab-figure{
+    background:#1f2937;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.microfab-figure:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,212,255,.25);
+}
+
+/* white frame like the TCAD figures: full image, never cropped */
+.microfab-media{
+    background:#fff;
+    padding:15px;
+    height:380px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.microfab-media img{
+    max-width:100%;
+    max-height:100%;
+    width:auto;
+    height:auto;
+    object-fit:contain;
+    display:block;
+}
+
+.microfab-video{
+    background:#000;
+    padding:0;
+}
+
+.microfab-video video{
+    max-width:100%;
+    max-height:100%;
+    display:block;
+    background:#000;
+}
+
+.microfab-figure figcaption{
+    padding:20px 25px;
+}
+
+.microfab-figure figcaption h4{
+    color:var(--accent);
+    margin-bottom:8px;
+}
+
+.microfab-figure figcaption p{
+    color:#d1d5db;
+    line-height:1.7;
+    font-size:.95rem;
+}
+
+.microfab-skills{
+    text-align:center;
+}
+
+.microfab-skills h3{
+    color:var(--accent);
+    margin-bottom:20px;
+}
+
+.microfab-skills .project-tags{
+    justify-content:center;
+}
+
+.microfab-overview .project-links{
+    display:flex;
+    justify-content:center;
+}
+
+@media(max-width:600px){
+    .microfab-gallery{
+        grid-template-columns:1fr;
+    }
+    .microfab-media{
+        height:300px;
+    }
+}
